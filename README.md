@@ -62,4 +62,4 @@ Configure `VITE_API_URL` no arquivo `.env` quando for iniciar essa integração.
 O pagamento é apenas uma simulação acadêmica. Nenhuma cobrança real é realizada.
 =======
 # sistema-gestao-pedidos-ecommerce
->>>>>>> 03f8e8d13c31bb27e5b538356163733350c2891d
+
