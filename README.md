@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # LojaFácil — Sistema de Gestão de Pedidos para E-commerce
 
 Projeto front-end desenvolvido com React para a Atividade Desafiadora de Front-End.
