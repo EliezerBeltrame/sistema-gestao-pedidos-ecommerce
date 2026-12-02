@@ -1,0 +1,12 @@
+import { Routes, Route } from 'react-router-dom'
+import Layout from './components/Layout'
+import Dashboard from './pages/Dashboard'
+import Products from './pages/Products'
+import ProductForm from './pages/ProductForm'
+import ProductDetails from './pages/ProductDetails'
+import Customers from './pages/Customers'
+import Cart from './pages/Cart'
+import Checkout from './pages/Checkout'
+import Orders from './pages/Orders'
+import NotFound from './pages/NotFound'
+export default function App(){return <Routes><Route element={<Layout/>}><Route index element={<Dashboard/>}/><Route path="produtos" element={<Products/>}/><Route path="produtos/novo" element={<ProductForm/>}/><Route path="produtos/:id" element={<ProductDetails/>}/><Route path="produtos/:id/editar" element={<ProductForm/>}/><Route path="clientes" element={<Customers/>}/><Route path="carrinho" element={<Cart/>}/><Route path="checkout" element={<Checkout/>}/><Route path="pedidos" element={<Orders/>}/><Route path="*" element={<NotFound/>}/></Route></Routes>}
